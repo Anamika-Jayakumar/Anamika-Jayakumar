@@ -1,4 +1,20 @@
-## Hi there 👋
+## Hi, I'm Anamika Jayakumar 👋
+
+Cybersecurity student at Victoria University in Melbourne.
+
+Skills
+- Python
+- Bash
+- Wireshark
+- Kali Linux
+- Cisco Packet Tracer
+- MySQL
+
+Projects
+- Enterprise Network Design
+- Network Forensics Investigation
+- Fail2Ban Attack Prevention
+- Phishing Detection System
 
 <!--
 **Anamika-Jayakumar/Anamika-Jayakumar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
