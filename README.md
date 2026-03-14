@@ -1,6 +1,6 @@
 ## Hi, I'm Anamika Jayakumar 👋
 
-Cybersecurity student at Victoria University in Melbourne.
+Cybersecurity student at Victoria University in Melbourne, Australia.
 
 Skills
 - Python
@@ -11,10 +11,10 @@ Skills
 - MySQL
 
 Projects
-- Enterprise Network Design
-- Network Forensics Investigation
-- Fail2Ban Attack Prevention
-- Phishing Detection System
+- Enterprise Network Design (Cisco Packet Tracer)
+- Network Forensics Investigation using Wireshark
+- Fail2Ban Attack Prevention (Kali Linux)
+- Phishing Detection System (Capstone Project)
 
 <!--
 **Anamika-Jayakumar/Anamika-Jayakumar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
