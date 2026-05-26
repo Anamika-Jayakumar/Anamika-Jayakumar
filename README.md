@@ -9,6 +9,7 @@ Skills
 - Kali Linux
 - Cisco Packet Tracer
 - MySQL
+- Javascript
 
 Projects
 - Enterprise Network Design (Cisco Packet Tracer)
